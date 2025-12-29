@@ -1,0 +1,2 @@
+Terraform .tfvars will be used in root module not in child module.In child module we can have veriables but value must be passwd in root module terraform.tfvars
+When there are nested map of object then we use dynamic block.Like in security group we have multiple rules and each rules is map of object.
